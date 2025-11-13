@@ -1,0 +1,14 @@
+INFO:     Will watch for changes in these directories: ['/workspaces/Lab5_Containerise']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [47082] using StatReload
+INFO:     Started server process [47101]
+INFO:     Waiting for application startup.
+2025-11-13 14:47:38,584 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-11-13 14:47:38,584 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2025-11-13 14:47:38,584 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-13 14:47:38,584 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("projects")
+2025-11-13 14:47:38,584 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-13 14:47:38,585 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("courses")
+2025-11-13 14:47:38,585 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-11-13 14:47:38,585 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.

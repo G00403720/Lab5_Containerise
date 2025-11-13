@@ -1,8 +1,8 @@
-__pycache__/
-*.pyc
-.env*
-.git
-.gitignore
-/tests/__pycache__/
-dist/
-build/
+__pycache__/ 
+*.pyc 
+.env* 
+.git 
+.gitignore 
+/tests/__pycache__/ 
+dist/ 
+build/ 
